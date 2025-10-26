@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Data Kewarganegaraan</string>
+    <string name="data_kewarganegaraan_indonesia">Data Kewarganegaraan Indonesia:</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nik">NIK</string>
+    <string name="kabupaten">Kabupaten</string>
+    <string name="kecamatan">Kecamatan</string>
+    <string name="desa">Desa</string>
+    <string name="rt">RT</string>
+    <string name="rw">RW</string>
+    <string name="jenis_kelamin">Jenis Kelamin:</string>
+    <string name="laki_laki">Laki-Laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="status_pernikahan">Status Pernikahan :</string>
+    <string name="belum_menikah">Belum Menikah</string>
+    <string name="menikah">Menikah</string>
+    <string name="cerai">Cerai</string>
+    <string name="simpan_data">Simpan Data</string>
+    <string name="reset_data">Reset Data</string>
+    <string name="daftar_warga_negara">Daftar Warga Negara:</string>
+    <string name="belum_ada_data">Belum ada data warga yang tersimpan.</string>
+    <string name="data_berhasil_disimpan">Data berhasil disimpan!</string>
+    <string name="semua_data_berhasil_dihapus">Semua data berhasil dihapus!</string>
+    <string name="semua_data_harus_diisi">Semua data harus diisi!</string>
+</resources>
